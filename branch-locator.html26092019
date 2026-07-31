@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title> Real Estates | Taxation services | Legal Services | Jewellers | Schools | Cherukuri Group  AP & Telangana</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="description" content="investment,investment company,top investment company,besty investment company,best investment company in hyderabad,top investment company in hyderabad,real estate investment,real estate investments in hyderabad,best real estate investment options in hyderabad,best investment plots in hyderabad,best places to invest in hyderabad 2017,hyderabad investment opportunities,deposits,types of deposit,saving deposit,constructions,hyderabad builders list,top real estate companies in hyderabad,best real estate company in hyderabad,best real estate plots,real estate plots,residential plots for sale,plots for sale hyderabad,plots for sale lb
+nagar,independent houses for sale in lb nagar hyderabad,apartment flats for sale,apartment flats in hyderabad, apartment flats for sale in hyderabad at Hyderabad, India."/>
+<meta name="keywords" content="investment,investment company,top investment company,besty investment company,best investment company in hyderabad,top investment company in hyderabad,real estate investment,real estate investments in hyderabad,best real estate investment options in hyderabad,best investment plots in hyderabad,best places to invest in hyderabad 2017,hyderabad investment opportunities,deposits,types of deposit,saving deposit,constructions,hyderabad builders list,top real estate companies in hyderabad,best real estate company in hyderabad,best real estate plots,real estate plots,residential plots for sale,plots for sale hyderabad,plots for sale lb nagar,independent houses for sale in lb nagar hyderabad,apartment flats for sale,apartment flats in hyderabad, apartment flats for sale in hyderabad,tax consultants, income tax filing, income tax preparation, income tax services, tax preparation services, income tax return, income tax consultants, tax preparation, tax services, tax consulting services"/>
+<link rel="canonical" href="http://www.cherukurigroup.com" />
+<meta name="ROBOTS" content="INDEX, FOLLOW" />
+<meta name="ROBOTS" content="ALL" />
+<meta name="googlebot" content="index,follow,archive" />
+<meta name="msnbot" content="index,follow,archive" />
+<meta name="author" content="Cherukuri Group" />
+<meta name="publisher" content=" Cherukuri Group " />
+<meta name="owner" content=" Cherukuri Group " />
+
+  <!-- Favicon - Browser favourite / shortcut icon for the website -->
+ <link rel="shortcut icon" href="resources/img/favicon.png">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="resources/vendor/font-awesome/css/font-awesome.min.css">
+
+  <!-- Magnific Popup Lightbox -->
+  <link rel="stylesheet" href="resources/vendor/magnifix-popup/magnific-popup.css">
+
+  <!-- Project Core CSS File ( Modified version of Bootstrap +  with Custom Styles at the bottom ) -->
+  <link rel="stylesheet" href="resources/css/main.css">
+
+  <!-- Your Custom CSS to override supplied Styles ) -->
+  <link rel="stylesheet" href="resources/css/custom.css">
+
+ 
+<script type="text/javascript">
+function showInfo(){
+    var divs=document.querySelectorAll(".paymentinfo"),
+    i,
+    // next line assumes only one element with this style
+    select=document.querySelectorAll(".cat_dropdown")[0], 
+    index;
+    for(i=0;i<divs.length;i++){
+        divs[i].style.display="none";
+    }
+    //get the index of the select
+    index=select.selectedIndex-2;
+    if(index>-1){
+        divs[index].style.display="block";
+        document.getElementById('payMethod').style.display = 'block';
+        return
+    }
+    document.getElementById('payMethod').style.display = 'none';
+}
+</script>
+</head>
+<body>
+
+<!-- =========================================================================================== -->
+<!-- =========================== Recent Photo Galleries ======================================== -->
+<!-- =========================================================================================== -->
+
+<section class="qt-recent-photo-galleries">
+
+  <div class="container">
+
+  </div>
+
+</section>
+<!-- =========================================================================================== -->
+<!-- =========================== Website Header ================================================ -->
+<!-- =========================================================================================== -->
+
+<header id="header" class="qt-header">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-sm-6 col-md-4">
+
+        <a class="qt-header-logo" href="index.html">
+         <img src="resources/img/logo-25years.gif">       </a>      </div>
+
+      <div class="col-sm-6 col-md-4 col-md-push-4">
+
+        <div class="qt-header-contact">
+
+          <div class="qt-header-phone">
+            <div align="center"><img src="resources/img/customercare.png">            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-12 col-md-4 col-md-pull-4">
+
+        <div align="center">
+          <ul class="qt-header-social-listing">
+            <li class="qt-header-social-item"><a href="https://www.facebook.com/CherukuriGroup" target="_blank"><i class="fa fa-facebook-square"></i></a></li>
+			<li class="qt-header-social-item"><a href="https://www.youtube.com/channel/UCSXIqWHn34h41Gh2GmzekDA" target="_blank"><i class="fa fa-youtube-square"></i></a></li>
+            <li class="qt-header-social-item"><a href="https://plus.google.com/u/0/111904903862839321680" target="_blank"><i class="fa fa-google-plus-square"></i></a></li>
+            <li class="qt-header-social-item"><a href="https://twitter.com/Cherukuri_Group" target="_blank"><i class="fa fa-twitter-square"></i></a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div><!-- row -->
+  </div><!-- container -->
+</header><!-- header -->
+
+
+<!-- =========================================================================================== -->
+<!-- =========================== Main Navigation Bar =========================================== -->
+<!-- =========================================================================================== -->
+
+<nav class="navbar navbar-default main-navigation qt-box-shadow">
+  <div class="container">
+
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="mobile-menu-text">MENU</span>
+        <span class="mobile-menu-bars">
+          <span class="glyphicon glyphicon-menu-hamburger" aria-hidden="true"></span>        </span>      </button>
+    </div>
+
+    <div class="collapse navbar-collapse">
+
+      <ul class="nav navbar-nav">
+
+         <li>
+          <a href="index.html" > Home </a>        </li>
+
+
+       
+          <li class="dropdown">
+          <a href="about-us.html"> About Us  <b class="caret"></b></a>
+          <ul class="dropdown-menu">
+            <li class=""><a href="key-contacts.html">Key Contacts</a></li>
+          </ul>
+        </li>
+
+      
+        <li class="dropdown">
+          <a href="services.html" >Units / Services <b class="caret"></b></a>
+          <ul class="dropdown-menu">
+            <li class=""><a href="real-estates.html">Real Estates</a></li>
+            <li class=""><a href="jewellers.html"> Jewellers</a></li>
+            <li class=""><a href="taxation-services.html">Taxation Services</a></li>
+            <li class=""><a href="legal-services.html">Legal Services</a></li>
+            <li class=""><a href="schools.html">Schools</a></li>
+          </ul>
+        </li>
+		
+		 <li class=""><a href="careers.php">  Careers</a></li>
+		   <li class=""><a href="social-activities.html"> Social Activities</a></li>
+		    <li class=""><a href="enquiry.php"> Enquiry</a></li>
+			<li class="" ><a href="saidesam.html"> Saidesam</a></li>
+			<li class="" ><a href="downloads.html"> Downloads</a></li>
+			 <li class=""><a href="contact-us.html"> Contact us</a></li>
+			 <li class="dropdown active" ><a href="branch-locator.html"> Branch Locator</a></li>
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div>
+</nav>
+
+
+
+
+<!-- =========================================================================================== -->
+<!-- =================== Begin page content ==================================================== -->
+<!-- =========================================================================================== -->
+
+<section class="qt-page-wrapper">
+  <div class="container">
+
+    <section class="row">
+
+      <div class="col-md-12">
+        <div class="qt-page-header">
+          <h2>Key contacts </h2>
+          <ol class="breadcrumb">
+            <li><a href="index.html">Home</a></li>
+			   <li class="active">Branch Locator</li>
+          </ol>
+        </div>
+      </div>
+
+      <!-- Global Services -->
+      <div class="col-md-12">
+        <div class="panel qt-panel-clean">
+
+         <br>
+
+          <div class="panel-body">
+
+                  <div class="container">
+  
+  <div class="table-responsive">
+    <table width="670" align="center" class="stylecontent">
+          <tr>
+            <td width="230"><h2 class="style3">BRANCH LOCATOR</h2></td>
+            <td width="370"><div id="tickets">
+                <select class="cat_dropdown" id="CAT_Custom_255276" name="CAT_Custom_255276" onChange="showInfo();">
+                  <option value=" ">-- Please select --</option>
+                  <option value="Member"></option>
+                  <option value="Member + 1 Guest">Head Office</option>
+                  <option value="Member + 2 Guest">Vanasthalipuram</option>
+                  <option value="Member + 3 Guests">Santoshnagar</option>
+                  <option value="Member + 4 Guest">Dilsukhnagar</option>
+                  <option value="Member + 5 Guest">Rajahmundry</option>
+                  <option value="Member + 6 Guest">Jaggampeta</option>
+                  <option value="Member + 7 Guest">A.S.Rao Nagar</option>
+                  <option value="Member + 8 Guest">Kukatpally</option>
+                  <option value="Member + 9 Guest">Tanuku</option>
+                  <option value="Member + 10 Guest">BHEL-LIG</option>
+                  <option value="Member + 11 Guest">Samarlakota</option>
+                  <option value="Member + 12 Guest">Guntur</option>
+                  <option value="Member + 13 Guest">Vijayawada</option>
+                  <option value="Member + 14 Guest">Tenali</option>
+                  <option value="Member + 15 Guest">Gudiwada</option>
+                  <option value="Member + 16 Guest">Kakinada</option>
+                  <option value="Member + 18 Guest">Narsaraopeta</option>
+                  <option value="Member + 19 Guest">Sangareddy</option>
+                  <option value="Member + 21 Guest">Warangal</option>
+                  <option value="Member + 22 Guest">New Nallakunta</option>
+                  <option value="Member + 23 Guest">Jaggaiahpeta</option>
+                  <option value="Member + 24 Guest">Akkayapalem</option>
+                  <option value="Member + 26 Guest">Eluru</option>
+                  <option value="Member + 27 Guest">Vinukonda</option>
+                  <option value="Member + 28 Guest">BHEL-MIG</option>
+                  <option value="Member + 29 Guest">Hastinapuram</option>
+                  <option value="Member + 31 Guest">Khammam</option>
+                  <option value="Member + 34 Guest">Nizampet</option>
+                  <option value="Member + 36 Guest">Chanda Nagar</option>
+                  <option value="Member + 37 Guest">Karmanghat</option>
+                  <option value="Member + 38 Guest">Champapet</option>
+                  <option value="Member + 40 Guest">Malkajgiri</option>
+                  <option value="Member + 43 Guest">Bommuru-Rajahmundry</option>
+				  <option value="Member + 46 Guest">Nagole</option>
+				   <option value="Member + 47 Guest">Vengal Rao Nagar</option>
+					<option value="Member + 50 Guest">Nacharam </option>
+										
+                </select>
+            </div></td>
+            <!--Meeseva dropdown-->
+          </tr>
+          <tr>
+            <td></td>
+            <td><div id="payMethod" style="display:none">
+                <div id="payOptions">
+                  <div id="payInfo">
+                    <div id="pay0" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">Plot No:29, Phase-1, Main Road, Opposite to Apollo Clinic, Vanasthalipuram, Hyderabad-500070, Telangana, INDIA.<br />
+                        Ms. Purnima,Marketing Manager, Ph : 8008668888 / 9885206666 / 9133353833<br />
+                        Email : info@cherukurigroup.com, purnima.d@cherukurigroup.org </p>
+                     <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15234.599316855001!2d78.5694574!3d17.3324365!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x8e4fad7e7d72fcc2!2sCherukuri+Group+Corporate+Office-+Real+Estates%2C+Investments%2C+Taxation+services%2C+Legal+services!5e0!3m2!1sen!2sin!4v1510044375309" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+	                        </div>
+                    <div id="pay1" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">Plot No. 13 & 14 BMA Towers, Opp: Reliance Fresh, Hyderabad-, 70, Vanasthalipuram Main Road, Hyderabad, Telangana 500070. 
+                        Mr.D.V.Joginath,Ph :9133353841 <br />
+                        Email :b01bdivanasthalipuram@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d564.5830876931758!2d78.56955395010576!3d17.33479067273766!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xf9e696da35a663b5!2sBMA+Towers!5e1!3m2!1sen!2sin!4v1526707074859" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+		                    </div>
+                    <div id="pay2" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">H.NO:17-1-6/A, SV Towers, Shop No:04, Beside Domino's Pizza, Santosh Nagar, Hyderabad-500059, T.S<br />
+                        Mr. G. Hari Prasad, Ph : 9133353859<br />
+                        Email :b02bdisanthoshnagar@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d828.8663475624835!2d78.5080135938196!3d17.348827430204423!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb986feeec8bcd%3A0xcde63a8e8e791064!2sCherukuri+Group+Santhoshnagar+Branch!5e1!3m2!1sen!2sin!4v1485580989511" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+		                    </div>
+                    <div id="pay3" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> H.No :13-7-20, Road No. 1, First Floor, Beside Konark Theatre, Madhurapuri Colony, Dilsukhnagar, Hyderabad-500060<br />
+                        Mr.V.Ch.Veerraju &amp; Ph: 9133353861<br />
+                        Email:b03bdidilsukhnagar@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d946.9014088899615!2d78.52446258255186!3d17.367941904606376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x836bb7674d3cb564!2sCherukuri+Group!5e1!3m2!1sen!2sin!4v1534231338433" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay4" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> H.No:20-1-44, Cherukuri Nilayam, Kambala Tank, Rajahmundry, E.G. Dist.-533105. Andhra Pradesh.<br />
+                        Mr. D.Srinivas Rao,  Ph : 9133353931<br />
+                        Email :b04bdirajahmundry@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1394.4001857315166!2d81.77708652098282!3d17.0130971469716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a37a409e8ebf979%3A0x7169393973088b3c!2sCherukuri+Group+Rajahmundry+Branch!5e1!3m2!1sen!2sin!4v1485581346970" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay5" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> Door No:6-76-A, Kakinada Road,Devi Center,Jaggampet,E.G. Dist.-533435. Andhra Pradesh.<br />
+                        Mr. A.Rambabu,Ph : 9133353944<br />
+                        Email :b06baijaggampeta@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1657.3110762837377!2d82.05762583219567!3d17.170042846140493!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3778375d269057%3A0xd369d1b7fed7a655!2sCherukuri+Group+Jaggampet+Branch!5e1!3m2!1sen!2sin!4v1485581469533" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay6" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">Shop No. 1-12-135 LIG B-31,1st floor, Near Good Luck kafe,Main Road, A S Rao nagar, Hyderabad - 500 062.<br />
+                        Mr B.Krishna Reddy, Ph : 9133353871<br />
+                        Email :b08bdiasraonagar@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d825.7513498332966!2d78.55957935768053!3d17.478280827334636!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9b8205e271e5%3A0x36ccc359a0313333!2sCherukuri+Group+A+S+Rao+Nagar+Branch!5e1!3m2!1sen!2sin!4v1485581546515" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay7" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> MIG - 298, Road No.4, KPHB, Kukatpally, Hyderabad-500 072, Telangana.<br />
+                        Mr. K.V.V.Vara Prasad,Ph : 9133353880<br />
+                        Email :b10baikukatpally@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d827.9259572619566!2d78.39778496117827!3d17.493592052669133!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb91ed2f5e5891%3A0x59639d562ef5ebdb!2sCherukuri+Group+Kukatpally+Branch!5e1!3m2!1sen!2sin!4v1485581597073" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay8" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> Door No. 34-13-11, Beside Gamini Petrol Bunk, <br />Near Kanaka Mahalaxmi Co-operative Bank,
+Rashtrapathi Road, Tanuku - 534211<br />
+                        Ms. D.V. Shiva Kumar, Ph : 9133353947<br />
+                        Email :b11baitanuku@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1974.2816640224185!2d81.67823899440974!3d16.756464987545204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a37b7eff96c6557%3A0x80bf9e1e1d5f1d39!2sCherukuri+Group+Tanuku+Branch!5e1!3m2!1sen!2sin!4v1485584694525" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay9" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> LIG/350, BHEL-LIG, Ramachandrapuram, Hyderabad-500 032.Telangana.<br />
+                        Mr.K.Subba Rao, Ph : 9133353893<br />
+                        Email :b14bdibhellig@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d584.7784331801573!2d78.28910631762666!3d17.503952635281948!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcbed5476e90f47%3A0x66da81cbb317845d!2sCherukuri+Group+BHEL-LIG+Branch!5e1!3m2!1sen!2s!4v1485583488924" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay10" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> D.No:18-1-11, Opp.State Bank of India, Main Road, Samarlakota,E.G. Dist.-533440. Andhra Pradesh.<br />
+                        Mr. R. Satyanarayana, Ph : 9133353937<br />
+                        Email :b15bdisamarlakot@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1069.1798615840753!2d82.1658017764193!3d17.054539178668367!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a378128ce54b201%3A0x6de66c2191b96ff2!2sCherukuri+Group+Samarlakota+Branch!5e1!3m2!1sen!2s!4v1485583582101" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay11" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> D.No. 6-19-49, Mattupally Complex,1st Floor, 9th Line,Arundalpet,Guntur-2. Andhra Pradesh.<br />
+                        Mr. Sk. Munvar, Ph : 9133353921<br />
+                        Email :b17bdiguntur@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1026.1116932051395!2d80.43766268244525!3d16.303942387853446!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4a75449dfce9eb%3A0x477729718c6e6145!2sCherukuri+group+guntur+Branch-Real+Estate+Investments%2C+Gst+Consultant%2C+Taxation+Services!5e1!3m2!1sen!2sin!4v1529737190827" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay12" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> Shop No. C-6B,Vijaya Saudha Apartments,Near High School Road Bus Stop,Bandar Road, Vijayawada,Andhra Pradesh.<br />
+                        Ms. P. Srinivasa Rao, Ph : 9133353917<br />
+                        Email :b19bdivijayawada@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1068.8673287166198!2d80.66507132388193!3d16.493382107139567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xaf645f6b81c619da!2sCherukuri+Group+Viajayawada+Branch+-+Real+Estates%2C+Investments%2C+Gst+Consultant%2C+Taxation+Services!5e1!3m2!1sen!2sin!4v1510056624739" width="850" height=300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay13" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">D.No.7-11-6,Gopalareddy Street,( Opp )Uma Towers, Ganganammapet, Tenali, Guntur District, A.P-522201<br />
+                        
+Mr.N.Vijay Kumar<br>Ph : 9133353926<br />
+                        Email :b20baitenali@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1068.0703470668102!2d80.64593772535243!3d16.239829999183623!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4a060f29e5a307%3A0xb479138212cb24c7!2sCherukuri+Group+Tenali+Branch!5e1!3m2!1sen!2sin!4v1485584899868" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay14" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> D.No:-10/219-A3, By Pass Road, Rajendra Nager, Gudiwada-521301, Andhra Pradesh.<br />
+                        Mr. S.V.P.K. Raghava Rao,Ph : 9133353919<br />
+                        Email :b22bdigudiwada@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1171.7660095527679!2d80.99295528981571!3d16.44447824104748!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a361b519b1a92a9%3A0x6964d3f21e78cc92!2sCherukuri+Group+Gudiwada+Branch!5e1!3m2!1sen!2sin!4v1485585014563" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay15" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">Shop No:3, 1st Floor, Subhadra Acrade, Bhanugundi Junction,Kakinada-3, Andhra Pradesh.<br />
+
+                        Mr.B.Veerendra Prasad, ph : 9133353951<br />
+                        Email : b24bdikakinada@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d988.9625849175164!2d82.23549021835949!3d16.97142235009949!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a382814a8b31f0d%3A0x3b04d9f3e7ede275!2sCherukuri+Group+Kakinada+Branch!5e1!3m2!1sen!2sin!4v1485585109328" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                   
+                    <div id="pay17" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">D.No:9-6-37,Arundal Peta OPP: SBI P&amp;F Branch,Narasaraopeta-522601.Andhra Pradesh.<br />
+                        Mr.SK.Mahaboob Basha<br> Ph : 9133353928<br />
+                        Email : b26bainarasaraopet@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1068.8928735705051!2d80.04542123843223!3d16.23493712635889!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4a81197c992871%3A0xf7fb4bb9c0143085!2sCherukuri+Group+Narasaraopet+Branch!5e1!3m2!1sen!2sin!4v1485585358577" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay18" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> Shop No.4&amp;5,First floor, Chandhrakala towers, OPP New Collectarate office,Sangareddy, Medak Dist,Telangana<br />
+                        Mr. P.Ravi Kumar, Ph : 9133353889<br />
+                        Email : b28bdisangareddy@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1068.2429784003536!2d78.08389646453091!3d17.595513675685723!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcbf98b901e7111%3A0x36d0e03969c39eec!2sCherukuri+Group+Sangareddy+Branch!5e1!3m2!1sen!2sin!4v1485585442969" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                   
+                    <div id="pay20" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> Shop No.11, lst Floor, Jakotia Complex, Pochammamaidan, OPP: Ratna Hotel, Warangal-506002, T.S<br />
+                        Ms. B.Durga, Ph : 9133353909<br />
+                        Email : b40bdiwarangal@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1168.4716210054132!2d79.59919817200559!3d17.989502873818687!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x85d3a4c6f13accc5!2sCherukuri+Group+Warangal+Branch!5e1!3m2!1sen!2s!4v1485585780340" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay21" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> H.No:2-2-647/3/A/1,Opp.Indian Bank, Shivam Road, New Nallakunta, Hyderabad,Telangana.<br />
+                        Mr. B. Sreekar Reddy,Ph : 9133353864<br />
+                        Email : b43bdinewnallakunta@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1390.9034248161724!2d78.51274497904883!3d17.39986392733255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb99a4722352c9%3A0x2a0ae0f4e6bac19a!2sCherukuri+Group+New+Nallakunta+Branch!5e1!3m2!1sen!2s!4v1485585916219" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay22" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> Beside Indian oil Bunk, Kodad Road, Jaggaiahpet, Krishna District, Andhra Pradesh.<br />
+                        Mr. Ch. Ramesh, Ph : 9133353923<br />
+                        Email : b49bdijaggaiahpet@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1067.5990498146527!2d80.09733909741286!3d16.893736192169293!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3507882fb9026b%3A0x8a342628edb39e82!2sCherukuri+Group+Jaggaiahpeta+Branch!5e1!3m2!1sen!2s!4v1485586014491" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                   <div id="pay23" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">D.No:49-34-28,Venkata Krishna Meena Plaza, 1st floor,Near Maharani Parlour,Main Road,Akkayapalem,Visakhapatnam-530016<br />
+                        Mr.Nagaraju, 9133353955 <br />
+                        Email :b38baiakkayyapalem@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1067.8928974384755!2d83.29963223820057!3d17.73573909925527!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x5e6d45f13f29a0b8!2sCherukuri+Group+Akkayapalem+Branch-Real+Estate+Investments%2C+Gst+Consultant%2C+Taxation+Services!5e1!3m2!1sen!2s!4v1509011121598" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                   
+                    <div id="pay25" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> H.No:23A-10-6/2, Shop No:3,  Rama Mahal Centre,  R.R.Peta, Eluru-2. Andhra Pradesh.<br />
+                       Mr.P.Satyanarayana <br> Ph : 9133353916<br />
+                        Email :b61bdieluru@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1068.4332899364879!2d81.10013589966212!3d16.71285939796237!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3614c974ba900f%3A0x98d5d8cae5337279!2sCherukuri+Group+Eluru+Branch!5e1!3m2!1sen!2s!4v1485586245802" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay26" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> Shop No. 323, 1st Floor,Jeevalayam Complex, Opp. RTC Depot, Palnad Road, Vinukonda - 522 647. Andhra Pradesh.<br />
+                      Mr.ramakrishna.N<br>  Ph : 9133353929<br />
+                        Email : b70baivinukonda@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1068.2748502649354!2d79.73933981242327!3d16.055409913092266!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4abd7e2e0bb80d%3A0xbd5aa8b86ca9207b!2sCherukuri+Group+Vinukonda+Branch!5e1!3m2!1sen!2s!4v1485586305450" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay27" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> MIG-1316, BHEL, Ramachandrapuram, Hyderabad, Telangana.<br />
+                        Mr. G.Srinivass Rao Ph : 9133353896<br />
+                        Email :  b72baibhelmig@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d692.9445723918149!2d78.30425281538754!3d17.482716232274065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb92c8a1c054d5%3A0x7e12c8061555a949!2sCHERUKURI+GROUP+BHEL+MIG+Branch!5e1!3m2!1sen!2s!4v1485586372594" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay28" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">D.No. 7-3-153/31,Plot No.31, Omkar Nagar, Opp. Omkar Nagar Bus Stop,Sagar Road,Hastinapuram, Hyderabad.<br />
+                        Mr. G. Hari Prasad,Ph : 9133353849<br />
+                        Email : b77baihasthinapuram@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d533.9567269649966!2d78.55042016667952!3d17.33668383096029!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcba209960f6efd%3A0x272a4f6e94d4603d!2sCherukuri+Group+Hasthinapuram+Branch!5e1!3m2!1sen!2s!4v1485586553289" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                   
+                    <div id="pay30" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">Door No : 11-3-95, 1st Floor, Gorkey Nursing Home, Wyra Road, Khammam -507001.<br />
+                        Mr.U V Pattabhi Ram Kumar, Ph : 9133353911<br />
+                        Email : b05bdikhammam@gmail.com </p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1270.7874639016457!2d80.14430535324767!3d17.250369147064674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3459cd0d02694f%3A0xb1c013dcce5e04f1!2sCherukuri+Group+Khammam+Branch!5e1!3m2!1sen!2sin!4v1485587331442" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                   
+                  
+                    <div id="pay33" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">D.No-1-119/70, Ground floor, Nizampet (Vill).Qutubullapur (Mdl), Hyd-500090<br />
+                        Mr.N.Dilip Kumar, Ph : 9133353883<br />
+                        Email :b85bainizampet@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1168.9165523182046!2d78.38025146475564!3d17.517150126912814!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb8dff0fb45b71%3A0x67d5f184901e02ce!2sCherukuri+Group+Nizampet+Branch!5e1!3m2!1sen!2sin!4v1485587693672" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    
+                    <div id="pay35" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">S.L.V Towers,2nd Floor,Shop no-101,Beside HDFC Bank,Chanda Nagar-500 050<br />
+                        Mr.M.Narayana Swamy, Ph : 9133353898 <br />
+                        Email : b88bdichandanagar@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d610.0890401485738!2d78.32431149817882!3d17.495504159567673!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x2fbbc5264d7f3e53!2sCherukuri+Group+Chandanagar+Branch!5e1!3m2!1sen!2sin!4v1534230596259" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    <div id="pay36" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> H.No : 7-1&7-1/1, Plot No : 124, 1st Floor, Beside Axis Bank, Gayatri Nagar 'X' Road, Karmanghat, Hyderabad.<br />
+                        Mr.N.Veera Badra Rao, Ph : 9133353856<br />
+                        Email :b74bdikharmanghat@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1152.9042432948634!2d78.53092557562556!3d17.337579037963696!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x1ee070926635ffd6!2sCherukuri+Group+Karmanghat+Branch-Real+Estates%2C+Investments%2C+Gst+Consultant%2C+Taxation+Services!5e1!3m2!1sen!2sin!4v1510224503604" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                   
+                    <div id="pay37" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">H.No :17-1-382/P/6, Plot No-6,Press Colony,Champapet,Hyd -500079<br />
+                        Mr.R.Nageshwara Naidu, Ph : 9133353857<br />
+                        Email :b90bdichampapet@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1068.3677243976215!2d78.5213171596878!3d17.35490368829574!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x885c086245135fbc!2sCherukuri+Group+Champapet+Branch!5e1!3m2!1sen!2sin!4v1485591843241" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                   
+                   
+                   
+                    <div id="pay39" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">H.No: 5-39/1, Shop No: 02, Near Police Station,
+                        Malkajgiri, Hyderabad-500047<br />
+                        Mr.K.Srinivasa Rao<br />
+                        Ph : 9133353873<br />
+                        Email :b21bdimalkajgiri@gmail.com
+</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d518.1555826046527!2d78.53656221430587!3d17.449697716187195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xf9144f2acf95a58e!2sCherukuri+Group+Malkajgiri+Branch+-+Real+Estate+Investments%2C+Gst+Consultant%2C+Taxation+Services!5e1!3m2!1sen!2sin!4v1515654246856" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                                       
+                   
+                   
+                    <div id="pay42" class="paymentinfo" style="display:none">
+                      <p class="stylecontent"> D.NO : 4-450, Balaji peta junction, Shop No :<br />
+                        4, 1st floor,T V R Shopping Complex,<br />
+                        Opp : Post Office,Bommuru,<br />
+                        Rajamahendravaram Rural - 533124.<br />
+                        Mr.P.Durgasrinu<br />
+                        Ph : 9133353939<br />
+                        Email :b31bdibommuru@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1187.5746721009978!2d81.79416186018915!3d16.976467474413987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x8b80d19cd58f64d7!2sCherukuri+Group+Bommuru+Branch(Rajahmundry+Rural)-Real+Estates%2C+Investments%2C+Taxation+Services!5e1!3m2!1sen!2sin!4v1510028162489" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+                    
+                   
+				  
+				   <div id="pay45" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">kausthubh Towers, Flat No: 204, 1st Floor, Above State Bank Of Patiala, Near Govt School, Nagole Road, Mohan Nagar, Kothapet, Hyd – 500035, T.S<br />
+                        Mr.G. Brahmajee Rao, 9133353851<br />
+                        Email :b34bdinagole@gmail.com</p>
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d826.467885745873!2d78.5481515213273!3d17.37312632127683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xc167bc12799b60ce!2sCherukuri+Group+Nagole+Branch-+Real+Estates%2C+Investments%2C+Gst+Consultant%2C+Taxation+Services!5e1!3m2!1sen!2sin!4v1510028582183" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+					
+					 <div id="pay46" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">H.No : 8-3-191/69/ST1, Kavitha Apartments, Near Ambedkar Statue, Vengal Rao Nagar, S.R Nagar, Hyd – 500038<br />
+                        Mr.A.Prabhakar,9133353878 <br />
+                        Email :b35bdivengalraonagar@gmail.com</p>
+						
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d788.7770800319522!2d78.43822069842923!3d17.442882638958892!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x8e9d206e78990f17!2sCherukuri+Group+Vengalrao+Nagar+Branch!5e1!3m2!1sen!2sin!4v1534245496591" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    </div>
+					
+					 	
+					
+					 <div id="pay49" class="paymentinfo" style="display:none">
+                      <p class="stylecontent">H.No: 4-9-2, Shop No:F4, Nawaz Plaza, HMT Nagar, Nacharam, Hyderabad-500076.<br />
+                        Mr.K.Ramakrishna, 9133353869 <br />
+						Email:b18bdinacharam@gmail.com
+                        </p>
+							<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d781.9379646012397!2d78.54694001736736!3d17.424063867979644!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xaba2b5f76736e666!2sCherukuri+Group+Nacharam+Branch+-+Real+Estate+Investments%2C+Gst+Consultant%2C+Taxation+Services!5e1!3m2!1sen!2sin!4v1515654074885" width="850" height="300" frameborder="0" style="border:0" allowfullscreen></iframe>					
+                    </div>
+					
+					
+					
+                  </div>
+                </div>
+            </div></td>
+          </tr>
+        </table>
+  </div>
+</div>
+          </div>
+        </div><!-- qt-panel-clean -->
+      </div>
+      <!-- col-md-4 -->
+
+     
+    </section>
+	
+	
+
+
+  </div>
+</section>
+
+
+
+
+
+<!-- =========================================================================================== -->
+<!-- =========================== Footer and Footer Bar ========================================= -->
+<!-- =========================================================================================== -->
+
+
+<footer class="qt-footer">
+
+  <div class="container">
+
+    <div class="row">
+
+      <section class="col-md-6 col-md-push-3">
+
+        <h3>About Us</h3>
+
+        <p align="justify">Founded in the year 1994, Cherukuri Group is a closely held family-managed, professionally running business organization, dealing in a variety of segments including Finance, Jewellery, Real Estate, Education, Legal Consultancy and Business Consultancy. In a span of over two decades, Cherukuri Group has built profitable businesses on innovation, solutions, reasonable price, excellence in performance, empowering employees and sustaining lasting customer relationships.
+The companies that make up The Cherukuri Group of Companies, which are headquartered in Hyderabad, </p>
+      </section>
+
+      <nav class="col-md-3 col-md-pull-6 col-sm-6">
+
+        <h3>Quick Links:</h3>
+
+        <ul class="qt-footer-nav">
+          <li><a href="index.html"><i class="fa fa-home fa-fw"></i> Home</a></li>
+          <li><a href="about-us.html"><i class="fa fa-group fa-fw"></i> About Us</a></li>
+          <li><a href="services.html"><i class="fa fa-camera fa-fw"></i> Units & Services</a></li>
+          <li><a href="careers.php"><i class="fa fa-folder-open fa-fw"></i> Careers</a></li>
+          <li><a href="social-activities.html"><i class="fa fa-calendar fa-fw"></i> social Activities</a></li>
+          <li><a href="contact-us.html"><i class="fa fa-envelope fa-fw"></i> Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <section class="col-md-3 col-sm-6">
+
+        <h3>How to reach us:</h3>
+
+        <address><p><strong>Plot No:29, Phase-1, Main Road,
+Near Police Station, Vanasthalipuram,<br>
+Hyderabad-500070, Telangana, INDIA.</p></address>
+
+        <ul class="qt-footer-contact">
+          <li><i class="fa fa-phone fa-fw"></i> 8008668888 / 9885206666</li>
+         
+          <li><i class="fa fa-envelope-o fa-fw"></i> <a href="mailto:info@cherukurigroup.com">info@cherukurigroup.com</a></li>
+        </ul>
+      </section>
+
+    </div><!-- end: row -->
+
+    <div class="row">
+      <div class="col-md-12">
+        <div class="qt-footer-bottom">
+          <p> cherukurigroup 2017. All rights reserved. </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</footer>
+
+
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+<script src="resources/vendor/jquery/jquery-1.11.1.min.js"></script>
+
+<!-- all compiled bootstap plugins -->
+<script src="resources/vendor/bootstrap/js/bootstrap.min.js"></script>
+
+<!-- Magnific Popup Lightbox -->
+<script src="resources/vendor/magnifix-popup/jquery.magnific-popup.min.js"></script>
+
+<!-- Bootstrap form validation library -->
+<script src="resources/vendor/jqBootstrapValidation/jqBootstrapValidation.js"></script>
+
+<!-- Script for the contact us form -->
+<script src="resources/js/contact-us.js"></script>
+
+
+<!-- Project Core JavaScript -->
+<script src="resources/js/main.js"></script>
+
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-59100558-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/582e881a2d02a274f99f7bab/default';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+
+</body>
+</html>
